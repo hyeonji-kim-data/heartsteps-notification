@@ -1,11 +1,13 @@
 # Evaluating When Walking Notifications Work through Causal Analysis of a Micro-Randomized Trial in Python
 
-Individual project, 2026 · [Portfolio page](https://hyeonji-kim-data.github.io/notifications.html)
-
 Does a response mean a notification worked? Using a micro-randomized trial, in which every notification was sent or withheld at random, this project measures whether walking notifications actually increased steps, when, and for whom, and evaluates rules for sending fewer of them.
 
 **Found that users kept responding to about 70% of walking notifications after the step effect had faded, and that a weekday lunch-to-evening rule could remove 44% of them with no detectable loss in steps.**
 
+- **Tools:** Python (pandas, NumPy, statsmodels, matplotlib)
+- **Methods:** GEE with participant-clustered, small-sample-corrected standard errors;  sensitivity analysis for missing data; policy evaluation with 95% confidence intervals
+- **Portfolio page:** [link](https://hyeonji-kim-data.github.io/notifications.html)
+- 
 ## Goal
 
 1. Can the published analysis be reproduced, and does the effect last over the study?
@@ -120,7 +122,7 @@ Compared with the current policy, which sends a notification at random with prob
 
 ## How to run
 
-1. `pip install -r requirements.txt` (tested on Python X.X).
+1. `pip install -r requirements.txt` (tested on Python 3.14.10).
 2. Notebooks 02–05 run on the included `data/processed/decision_points.csv`.
 3. Notebooks 01, 06, and 07 also need the raw files: download `suggestions.csv`, `users.csv`, `jbsteps.csv`, and `gfsteps.csv` into `data/raw/`. Running 01 rebuilds `decision_points.csv`.
 
