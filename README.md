@@ -1,4 +1,4 @@
-# Evaluating When Walking Notifications Work through Causal Analysis of a Micro-Randomized Trial in Python
+# Evaluating Walking Notification Effectiveness Through Causal Analysis in Python
 
 Does a response mean a notification worked? Using a micro-randomized trial, in which every notification was sent or withheld at random, this project measures whether walking notifications actually increased steps, when, and for whom, and evaluates rules for sending fewer of them.
 
