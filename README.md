@@ -7,7 +7,7 @@ Does a response mean a notification worked? Using a micro-randomized trial, in w
 - **Tools:** Python (pandas, NumPy, statsmodels, matplotlib)
 - **Methods:** GEE with participant-clustered, small-sample-corrected standard errors;  sensitivity analysis for missing data; policy evaluation with 95% confidence intervals
 - **Portfolio page:** [link](https://hyeonji-kim-data.github.io/notifications.html)
-- 
+
 ## Goal
 
 1. Can the published analysis be reproduced, and does the effect last over the study?
